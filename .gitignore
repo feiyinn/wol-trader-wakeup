@@ -1,0 +1,25 @@
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# 本地虚拟环境
+.venv/
+
+# 本地配置文件
+.env
+
+# 运行期数据与日志
+data/
+
+# 操作系统与编辑器杂项
+.DS_Store
+Thumbs.db

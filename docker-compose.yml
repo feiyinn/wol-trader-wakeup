@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  wol-trader-wakeup:
+    build: .
+    container_name: wol-trader-wakeup
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
